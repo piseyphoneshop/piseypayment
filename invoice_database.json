@@ -6170,6 +6170,33 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-01-004-1796117508496",
+      "invoiceNumber": "004",
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T09:31:46.140Z",
+      "customer": "Yorn sokunthea",
+      "note": "Set ស្វាយ",
+      "source": "Page1",
+      "paymentStatus": "deposit",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "Huawei  11.5 | Ram8GB 128GB | + Keyboard KH +  ស្រោម + ប៊ិច ថែមស្គ្រីន",
+          "qty": 1,
+          "amount": "216.00$"
+        }
+      ],
+      "serviceAmount": "$10.00",
+      "totalUSD": "$226.00",
+      "totalKHR": "926,600៛",
+      "infoLines": [
+        "💵 បានបង់មុន (Paid) = 15.00$  (61,500៛)",
+        "🔴 នៅសល់ត្រូវបង់ (Balance) = 211.00$  (865,100៛)",
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ សេវា COD ✅"
+      ]
     }
   ]
 }

@@ -6899,6 +6899,31 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-06-008-1796547292121",
+      "invoiceNumber": "008",
+      "date": "2026-12-06",
+      "datetime": "2026-12-06T08:54:44.320Z",
+      "customer": "So vannary",
+      "note": "E n vanny",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPhone 11 សាណុំ Zin | ឥវ៉ាន់ No Reset  - ថែម 1set",
+          "qty": 1,
+          "amount": "129.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$131.50",
+      "totalKHR": "539,150៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

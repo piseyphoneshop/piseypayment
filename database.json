@@ -1303,6 +1303,14 @@
             "price": 343,
             "currency": "USD",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPad%2010%20Generation.jpg"
+        },
+        {
+            "id": "N32",
+            "name": "New Box | Huawei 11.5 Ram8 256GB | ថែម 1 Set",
+            "category": "Tablet",
+            "price": 309,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/New%20box.jpg"
         }
     ]
 }

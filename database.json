@@ -1311,6 +1311,14 @@
             "price": 309,
             "currency": "USD",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/New%20box.jpg"
+        },
+        {
+            "id": "v12",
+            "name": "PaperMate + Flash Huawei Air |12GB 256GBl + ថែមដុំសាក",
+            "category": "Tablet",
+            "price": 360,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/B02.jpg"
         }
     ]
 }

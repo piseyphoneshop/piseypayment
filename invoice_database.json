@@ -7355,6 +7355,81 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ សេវា COD ✅"
       ]
+    },
+    {
+      "id": "2026-12-10-004-1796890943567",
+      "invoiceNumber": "004",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T08:22:17.747Z",
+      "customer": "Siin caaw",
+      "note": "Kmao",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "print_failed",
+      "items": [
+        {
+          "name": "iPad Mini 1st Gen - iOS 6.1.3 (Premium) | 16GB WiFi + ថែមស្រោម ខ្សែសាកដុំ",
+          "qty": 1,
+          "amount": "50.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$52.50",
+      "totalKHR": "215,250៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
+    },
+    {
+      "id": "2026-12-10-004-1796891023678",
+      "invoiceNumber": "004",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T08:23:36.010Z",
+      "customer": "Siin caaw",
+      "note": "Kmao",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "print_failed",
+      "items": [
+        {
+          "name": "iPad Mini 1st Gen - iOS 6.1.3 (Premium) | 16GB WiFi + ថែមស្រោម ខ្សែសាកដុំ",
+          "qty": 1,
+          "amount": "50.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$52.50",
+      "totalKHR": "215,250៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
+    },
+    {
+      "id": "2026-12-10-004-1796891048469",
+      "invoiceNumber": "004",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T08:24:02.334Z",
+      "customer": "Siin caaw",
+      "note": "Kmao",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad Mini 1st Gen - iOS 6.1.3 (Premium) | 16GB WiFi + ថែមស្រោម ខ្សែសាកដុំ",
+          "qty": 1,
+          "amount": "50.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$52.50",
+      "totalKHR": "215,250៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

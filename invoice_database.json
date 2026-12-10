@@ -7515,6 +7515,36 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-10-008-1796898439328",
+      "invoiceNumber": "008",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T10:26:38.697Z",
+      "customer": "Chan Thim",
+      "note": "Ipad sor",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad Mini 1st Gen - iOS 6.1.3 (Premium) | 16GB WiFi + ថែមស្រោម ខ្សែសាកដុំ",
+          "qty": 1,
+          "amount": "50.00$"
+        },
+        {
+          "name": "ស្រោម Mini 1-3  | No Pencil",
+          "qty": 1,
+          "amount": "8.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$60.50",
+      "totalKHR": "248,050៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

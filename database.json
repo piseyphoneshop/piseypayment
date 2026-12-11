@@ -1319,6 +1319,14 @@
             "price": 360,
             "currency": "USD",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/B02.jpg"
+        },
+        {
+            "id": "B11",
+            "name": "កាស Bluetooth",
+            "category": "Tablet",
+            "price": 19,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/Box%20Charger.jpg"
         }
     ]
 }

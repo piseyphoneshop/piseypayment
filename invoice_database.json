@@ -7738,6 +7738,33 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ J&T ✅"
       ]
+    },
+    {
+      "id": "2026-12-11-008-1796973275454",
+      "invoiceNumber": "008",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T07:13:44.624Z",
+      "customer": "សុ ធារី",
+      "note": "Chingchang",
+      "source": "Page2",
+      "paymentStatus": "deposit",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad 9.7 + ខេស + Keyboard KH + ប៊ិច |ថែម 1set",
+          "qty": 1,
+          "amount": "123.00$"
+        }
+      ],
+      "serviceAmount": "$10.00",
+      "totalUSD": "$133.00",
+      "totalKHR": "545,300៛",
+      "infoLines": [
+        "💵 បានបង់មុន (Paid) = 15.00$  (61,500៛)",
+        "🔴 នៅសល់ត្រូវបង់ (Balance) = 118.00$  (483,800៛)",
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ សេវា COD ✅"
+      ]
     }
   ]
 }

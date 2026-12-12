@@ -1335,6 +1335,14 @@
             "price": 329,
             "currency": "USD",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPhone%2015%20PM.jpg"
+        },
+        {
+            "id": "V21",
+            "name": "Magic Huawei MatePad Air 12",
+            "category": "Accessory",
+            "price": 65,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/MagicKeybord.png"
         }
     ]
 }

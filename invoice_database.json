@@ -8012,6 +8012,38 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-12-007-1797059637031",
+      "invoiceNumber": "007",
+      "date": "2026-12-12",
+      "datetime": "2026-12-12T07:13:48.709Z",
+      "customer": "លី អ៊ីសាល",
+      "note": "យក keyboard Khmer black",
+      "source": "Telegram",
+      "paymentStatus": "deposit",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "Global - Huawei 11.5s | Flash + Paper | Ram8g 256 - ថែម 1 ចប់",
+          "qty": 1,
+          "amount": "324.00$"
+        },
+        {
+          "name": "ខេស iPhone X , Xs",
+          "qty": 1,
+          "amount": "3.00$"
+        }
+      ],
+      "serviceAmount": "$10.00",
+      "totalUSD": "$337.00",
+      "totalKHR": "1,381,700៛",
+      "infoLines": [
+        "💵 បានបង់មុន (Paid) = 15.00$  (61,500៛)",
+        "🔴 នៅសល់ត្រូវបង់ (Balance) = 322.00$  (1,320,200៛)",
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ សេវា COD ✅"
+      ]
     }
   ]
 }

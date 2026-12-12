@@ -7930,6 +7930,33 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-12-004-1797056512598",
+      "invoiceNumber": "004",
+      "date": "2026-12-12",
+      "datetime": "2026-12-12T06:21:49.489Z",
+      "customer": "Roth",
+      "note": "Blue all case 1tek",
+      "source": "Telegram",
+      "paymentStatus": "deposit",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "Huawei 11.5s 8GB 256GB | Keyboard Touch ស្រោម +ប៊ិច ថែមស្គ្រីន",
+          "qty": 1,
+          "amount": "232.00$"
+        }
+      ],
+      "serviceAmount": "$10.00",
+      "totalUSD": "$242.00",
+      "totalKHR": "992,200៛",
+      "infoLines": [
+        "💵 បានបង់មុន (Paid) = 15.00$  (61,500៛)",
+        "🔴 នៅសល់ត្រូវបង់ (Balance) = 227.00$  (930,700៛)",
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ សេវា COD ✅"
+      ]
     }
   ]
 }

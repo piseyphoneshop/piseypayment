@@ -7875,6 +7875,31 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ J&T ✅"
       ]
+    },
+    {
+      "id": "2026-12-12-002-1797046399887",
+      "invoiceNumber": "002",
+      "date": "2026-12-12",
+      "datetime": "2026-12-12T03:33:10.431Z",
+      "customer": "ឃុន វិភា សាលាព្រៃនប់",
+      "note": "Ipad ប្រាក់ ដាក់កម្មវិធី PLP បាច់ហ្គេមទេ",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad 6th Gen ស៊ីម 32GB - ថែម 1Set",
+          "qty": 1,
+          "amount": "129.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$131.50",
+      "totalKHR": "539,150៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

@@ -7957,6 +7957,36 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ សេវា COD ✅"
       ]
+    },
+    {
+      "id": "2026-12-12-005-1797057985509",
+      "invoiceNumber": "005",
+      "date": "2026-12-12",
+      "datetime": "2026-12-12T06:45:07.826Z",
+      "customer": "Rechany son",
+      "note": "Blue all",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "Keyboard KH",
+          "qty": 1,
+          "amount": "11.00$"
+        },
+        {
+          "name": "Case Huawei MatePad 11.5s",
+          "qty": 1,
+          "amount": "10.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$23.50",
+      "totalKHR": "96,350៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

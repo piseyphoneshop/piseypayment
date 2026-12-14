@@ -8358,6 +8358,63 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-14-005-1797239339077",
+      "invoiceNumber": "005",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T09:08:23.530Z",
+      "customer": "Iliss",
+      "note": "Red som good tic b",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPhone XR 64GB ស៊ីម  | ថែម 1Set",
+          "qty": 1,
+          "amount": "75.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$77.50",
+      "totalKHR": "317,750៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
+    },
+    {
+      "id": "2026-12-14-006-1797240324992",
+      "invoiceNumber": "006",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T09:25:21.026Z",
+      "customer": "Soy pitor",
+      "note": "Black",
+      "source": "Telegram",
+      "paymentStatus": "deposit",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad Mini 1st Gen - iOS 6.1.3 (Premium) | 16GB WiFi + ថែមស្រោម ខ្សែសាកដុំ",
+          "qty": 1,
+          "amount": "50.00$"
+        },
+        {
+          "name": "ស្រ្គីន",
+          "qty": 1,
+          "amount": "2.50$"
+        }
+      ],
+      "serviceAmount": "$10.00",
+      "totalUSD": "$62.50",
+      "totalKHR": "256,250៛",
+      "infoLines": [
+        "💵 បានបង់មុន (Paid) = 15.00$  (61,500៛)",
+        "🔴 នៅសល់ត្រូវបង់ (Balance) = 47.50$  (194,750៛)",
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ សេវា COD ✅"
+      ]
     }
   ]
 }

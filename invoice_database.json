@@ -8385,38 +8385,6 @@
       ]
     },
     {
-      "id": "2026-12-14-006-1797240324992",
-      "invoiceNumber": "006",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T09:25:21.026Z",
-      "customer": "Soy pitor",
-      "note": "Black",
-      "source": "Telegram",
-      "paymentStatus": "deposit",
-      "printStatus": "success",
-      "items": [
-        {
-          "name": "iPad Mini 1st Gen - iOS 6.1.3 (Premium) | 16GB WiFi + ថែមស្រោម ខ្សែសាកដុំ",
-          "qty": 1,
-          "amount": "50.00$"
-        },
-        {
-          "name": "ស្រ្គីន",
-          "qty": 1,
-          "amount": "2.50$"
-        }
-      ],
-      "serviceAmount": "$10.00",
-      "totalUSD": "$62.50",
-      "totalKHR": "256,250៛",
-      "infoLines": [
-        "💵 បានបង់មុន (Paid) = 15.00$  (61,500៛)",
-        "🔴 នៅសល់ត្រូវបង់ (Balance) = 47.50$  (194,750៛)",
-        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
-        "ផ្ញើរតាមរយះ សេវា COD ✅"
-      ]
-    },
-    {
       "id": "2026-12-14-007-1797242793990",
       "invoiceNumber": "007",
       "date": "2026-12-14",

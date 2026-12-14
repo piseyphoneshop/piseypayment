@@ -8415,6 +8415,36 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ សេវា COD ✅"
       ]
+    },
+    {
+      "id": "2026-12-14-007-1797242793990",
+      "invoiceNumber": "007",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T10:06:28.848Z",
+      "customer": "Soy pitor",
+      "note": "Black final invoice ✓",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad Mini 1st Gen - iOS 6.1.3 (Premium) | 16GB WiFi + ថែមស្រោម ខ្សែសាកដុំ",
+          "qty": 1,
+          "amount": "50.00$"
+        },
+        {
+          "name": "ស្រ្គីន",
+          "qty": 1,
+          "amount": "2.50$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$55.00",
+      "totalKHR": "225,500៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

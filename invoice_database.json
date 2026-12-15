@@ -8503,6 +8503,31 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-15-002-1797321339957",
+      "invoiceNumber": "002",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T07:52:52.521Z",
+      "customer": "ធន ឈួន",
+      "note": "ស",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPhone 7 - Grade A++",
+          "qty": 1,
+          "amount": "25.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$27.50",
+      "totalKHR": "112,750៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

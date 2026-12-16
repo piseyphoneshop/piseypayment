@@ -8693,6 +8693,61 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-16-006-1797391986888",
+      "invoiceNumber": "006",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T03:32:59.985Z",
+      "customer": "Bun ny",
+      "note": "Change keyboard Khmer color black and case black too សុំស្អាតៗបង✓",
+      "source": "Page2",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "Global - Huawei 11.5s | Flash + Paper | Ram8g 256 - ថែម 1 ចប់",
+          "qty": 1,
+          "amount": "324.00$"
+        },
+        {
+          "name": "ខេស iPhone X , Xs",
+          "qty": 1,
+          "amount": "3.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$329.50",
+      "totalKHR": "1,350,950៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
+    },
+    {
+      "id": "2026-12-16-007-1797404302995",
+      "invoiceNumber": "007",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T06:58:17.067Z",
+      "customer": "Rinzy Et",
+      "note": "អូនកក់កាល 4|12|26 លូវបង់គ្រប់ហើយ✓",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPhone 15 Pro Max 256GB អេក្រង់គេមតូច | Bypass | - ថែម 1set",
+          "qty": 1,
+          "amount": "295.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$297.50",
+      "totalKHR": "1,219,750៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

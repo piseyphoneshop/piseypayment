@@ -8803,6 +8803,56 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-17-003-1797488901404",
+      "invoiceNumber": "003",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T06:28:08.046Z",
+      "customer": "ឃុន វិភា",
+      "note": "វៃដូរថែម 68$",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "print_failed",
+      "items": [
+        {
+          "name": "Huawei MatePad 11.5s | Ram8GB 256GB",
+          "qty": 1,
+          "amount": "187.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$189.50",
+      "totalKHR": "776,950៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
+    },
+    {
+      "id": "2026-12-17-003-1797488919495",
+      "invoiceNumber": "003",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T06:28:29.330Z",
+      "customer": "ឃុន វិភា",
+      "note": "វៃដូរថែម 68$",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "Huawei MatePad 11.5s | Ram8GB 256GB",
+          "qty": 1,
+          "amount": "187.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$189.50",
+      "totalKHR": "776,950៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

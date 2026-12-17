@@ -8778,6 +8778,31 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-17-002-1797475123735",
+      "invoiceNumber": "002",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T02:38:39.047Z",
+      "customer": "Sokheangnvg",
+      "note": "KBkh blue case blue",
+      "source": "Page2",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "Huawei 11.5s 8GB 256GB | Keyboard KH +ស្រោម +ប៊ិច ថែមស្គ្រីន",
+          "qty": 1,
+          "amount": "228.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$230.50",
+      "totalKHR": "945,050៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

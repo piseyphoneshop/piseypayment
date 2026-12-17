@@ -1311,6 +1311,14 @@
             "price": 65,
             "currency": "USD",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/MagicKeybord.png"
+        },
+        {
+            "id": "R12",
+            "name": "iPad 5Gen |32GB| ស៊ីម + WiFi - ថែម ខេស  ស្គ្រីន Charging",
+            "category": "iPad",
+            "price": 95,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPad%209.7inch%205th.jpg"
         }
     ]
 }

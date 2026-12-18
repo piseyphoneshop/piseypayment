@@ -1327,6 +1327,22 @@
             "price": 190000,
             "currency": "KHR",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPad%20Mini%203.jpg"
+        },
+        {
+            "id": "c12",
+            "name": "iPad Mini4 | 16GB | ស្ទើរ WiFi only",
+            "category": "iPad",
+            "price": 180000,
+            "currency": "KHR",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPad%20Mini%203.jpg"
+        },
+        {
+            "id": "V87",
+            "name": "iPad Air2 | 64GB | ស្ទើរ WiFi Only",
+            "category": "iPad",
+            "price": 250000,
+            "currency": "KHR",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPad%209.7inch%205th.jpg"
         }
     ]
 }

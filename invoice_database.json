@@ -9122,6 +9122,31 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-18-007-1797581186316",
+      "invoiceNumber": "007",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T08:06:21.361Z",
+      "customer": "Measa sopheab",
+      "note": "អត់ទាន់បង់ប្រាក់",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad Air2 | 64GB | ស្ទើរ WiFi Only",
+          "qty": 1,
+          "amount": "250,000៛"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$63.48",
+      "totalKHR": "260,250៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

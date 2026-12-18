@@ -8933,6 +8933,31 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-18-001-1797564435963",
+      "invoiceNumber": "001",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T03:27:04.289Z",
+      "customer": "Mo ly",
+      "note": "Case black",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad Air2 |16GB| ស្ទើរតិចតួច",
+          "qty": 1,
+          "amount": "190,000៛"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$48.84",
+      "totalKHR": "200,250៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

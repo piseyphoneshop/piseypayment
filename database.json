@@ -1319,6 +1319,14 @@
             "price": 95,
             "currency": "USD",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPad%205Gen.jpg"
+        },
+        {
+            "id": "W12",
+            "name": "iPad Air2 |16GB| ស្ទើរតិចតួច",
+            "category": "iPad",
+            "price": 190000,
+            "currency": "KHR",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPad%20Mini%203.jpg"
         }
     ]
 }

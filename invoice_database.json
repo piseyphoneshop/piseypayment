@@ -9095,6 +9095,41 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-19-001-1797648359171",
+      "invoiceNumber": "001",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T02:45:55.115Z",
+      "customer": "Nhä",
+      "note": "",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad Mini4 | 64GB | ស្ទើ WiFi Only",
+          "qty": 1,
+          "amount": "230,000៛"
+        },
+        {
+          "name": "ស្រោម Mini 4-5 | No Pencil",
+          "qty": 1,
+          "amount": "8.00$"
+        },
+        {
+          "name": "ស្រ្គីន",
+          "qty": 1,
+          "amount": "2.50$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$69.10",
+      "totalKHR": "283,300៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

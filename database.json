@@ -1357,15 +1357,15 @@
             "name": "iPad Mini4 | 64GB | ស្ទើ WiFi Only",
             "category": "iPad",
             "price": 230000,
-            "currency": "USD",
+            "currency": "KHR",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPad%209.7inch%205th.jpg"
         },
         {
             "id": "V32",
             "name": "iPad Mini4 |32GB| ស្ទើរ WiFi Only",
             "category": "iPad",
-            "price": 230000,
-            "currency": "USD",
+            "price": 210000,
+            "currency": "KHR",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPad%209.7inch%205th.jpg"
         }
     ]

@@ -9185,6 +9185,33 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-19-004-1797662986617",
+      "invoiceNumber": "004",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T06:49:41.788Z",
+      "customer": "Bo rey",
+      "note": "",
+      "source": "Page1",
+      "paymentStatus": "deposit",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad 6th |32GB| ស៊ីម +WiFi - ថែម ខេស ស្គ្រីន Charging",
+          "qty": 1,
+          "amount": "528,900៛"
+        }
+      ],
+      "serviceAmount": "$10.00",
+      "totalUSD": null,
+      "totalKHR": "569,900៛",
+      "infoLines": [
+        "💵 បានបង់មុន (Paid) = 70,000៛",
+        "🔴 នៅសល់ត្រូវបង់ (Balance) = 499,900៛",
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ សេវា COD ✅"
+      ]
     }
   ]
 }

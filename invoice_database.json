@@ -9427,6 +9427,31 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-21-001-1797821651216",
+      "invoiceNumber": "001",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T02:54:01.575Z",
+      "customer": "អ៊ឹម អុយ",
+      "note": "ដាក់កម្មវិធី",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPhone 8 64GB ស៊ីម  | ថែម 1Set",
+          "qty": 1,
+          "amount": "170,000៛"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$43.96",
+      "totalKHR": "180,250៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

@@ -9651,6 +9651,36 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-22-005-1797926470304",
+      "invoiceNumber": "005",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T07:39:42.966Z",
+      "customer": "Ah rey",
+      "note": "Ipad black",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad 9.7 |32GB| ស៊ីម +WiF - ថែម ខ្សែសាកដុំសាក",
+          "qty": 1,
+          "amount": "89.00$"
+        },
+        {
+          "name": "ស្រោម iPad 9.7",
+          "qty": 1,
+          "amount": "10.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$101.50",
+      "totalKHR": "416,150៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

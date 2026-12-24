@@ -9976,6 +9976,31 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-24-001-1798080017948",
+      "invoiceNumber": "001",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T02:32:48.355Z",
+      "customer": "វ៉ែន សៀវវៃ",
+      "note": "ពណ៌ matcha សុំ mouse",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "Huawei 11.5s | Ram8GB 256GB | + Magic Keyboard  +  ប៊ិច ថែមស្គ្រីន",
+          "qty": 1,
+          "amount": "249.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$251.50",
+      "totalKHR": "1,031,150៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

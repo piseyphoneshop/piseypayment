@@ -10148,6 +10148,36 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-25-004-1798180845548",
+      "invoiceNumber": "004",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T06:40:39.646Z",
+      "customer": "CHIVON",
+      "note": "",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad Mini4 |32GB | - ខ្សែសាកដុំសាក",
+          "qty": 1,
+          "amount": "260,000៛"
+        },
+        {
+          "name": "ស្រ្គីន",
+          "qty": 1,
+          "amount": "2.50$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$68.41",
+      "totalKHR": "280,500៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

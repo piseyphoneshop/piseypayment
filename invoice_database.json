@@ -10235,6 +10235,38 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-25-007-1798189291047",
+      "invoiceNumber": "007",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T09:01:26.056Z",
+      "customer": "Sopheak seang",
+      "note": "",
+      "source": "PageVIP",
+      "paymentStatus": "deposit",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad 9.7 |32GB| ស៊ីម + WiFi - ថែម ខេសថ្លា  Charging",
+          "qty": 1,
+          "amount": "95.00$"
+        },
+        {
+          "name": "ស្រ្គីន",
+          "qty": 1,
+          "amount": "2.50$"
+        }
+      ],
+      "serviceAmount": "$10.00",
+      "totalUSD": "$107.50",
+      "totalKHR": "440,750៛",
+      "infoLines": [
+        "💵 បានបង់មុន (Paid) = 15.00$  (61,500៛)",
+        "🔴 នៅសល់ត្រូវបង់ (Balance) = 92.50$  (379,250៛)",
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ សេវា COD ✅"
+      ]
     }
   ]
 }

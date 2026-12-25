@@ -10053,6 +10053,41 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ សេវា COD ✅"
       ]
+    },
+    {
+      "id": "2026-12-25-001-1798163030822",
+      "invoiceNumber": "001",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T01:43:46.113Z",
+      "customer": "ស្រីម៉ៅ",
+      "note": "Set khkb oink✓ pen no tmor✓",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "Stylus Pencil",
+          "qty": 1,
+          "amount": "10.00$"
+        },
+        {
+          "name": "Case Huawei MatePad 11.5s",
+          "qty": 1,
+          "amount": "10.00$"
+        },
+        {
+          "name": "Keyboard KH",
+          "qty": 1,
+          "amount": "11.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$33.50",
+      "totalKHR": "137,350៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

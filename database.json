@@ -1383,6 +1383,22 @@
             "price": 0,
             "currency": "USD",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/Pen%2010%24%20(No%20Charge).jpg"
+        },
+        {
+            "id": "V98",
+            "name": "iPad 5 Gen | 32GB | ស៊ីម + WiFi",
+            "category": "iPad",
+            "price": 98,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPad%20Mini%204th.jpg"
+        },
+        {
+            "id": "C76",
+            "name": "iPad 6 Gen | 32GB | ស៊ីម + WiFi",
+            "category": "iPad",
+            "price": 129,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPad%209.7inch%206th.jpg"
         }
     ]
 }

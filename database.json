@@ -1375,6 +1375,14 @@
             "price": 260000,
             "currency": "KHR",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPad%209.7inch%205th.jpg"
+        },
+        {
+            "id": "Xv21",
+            "name": "ថែម Stylus Pen",
+            "category": "Accessory",
+            "price": 0,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/Pen%2010%24%20(No%20Charge).jpg"
         }
     ]
 }

@@ -10150,6 +10150,36 @@
       ]
     },
     {
+      "id": "2026-12-25-004-1798180845548",
+      "invoiceNumber": "004",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T06:40:39.646Z",
+      "customer": "CHIVON",
+      "note": "",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad Mini4 |32GB | - ខ្សែសាកដុំសាក",
+          "qty": 1,
+          "amount": "260,000៛"
+        },
+        {
+          "name": "ស្រ្គីន",
+          "qty": 1,
+          "amount": "2.50$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$68.41",
+      "totalKHR": "280,500៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
+    },
+    {
       "id": "2026-12-25-005-1798186985464",
       "invoiceNumber": "005",
       "date": "2026-12-25",
@@ -10454,36 +10484,6 @@
       "serviceAmount": "$2.50",
       "totalUSD": "$103.00",
       "totalKHR": "422,300៛",
-      "infoLines": [
-        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
-        "ផ្ញើរតាមរយះ VET ✅"
-      ]
-    },
-    {
-      "id": "2026-12-27-007-1798350531289",
-      "invoiceNumber": "007",
-      "date": "2026-12-27",
-      "datetime": "2026-12-27T05:48:30.329Z",
-      "customer": "មឿនស្រីពេជ្រ",
-      "note": "យកពណ៌ប្រាក់",
-      "source": "Telegram",
-      "paymentStatus": "unpaid",
-      "printStatus": "success",
-      "items": [
-        {
-          "name": "iPad 6th |32GB| ស៊ីម +WiFi - Free ខេសម៉ូត Free ប៊ិច + Charging",
-          "qty": 1,
-          "amount": "129.00$"
-        },
-        {
-          "name": "ស្រ្គីន",
-          "qty": 1,
-          "amount": "2.50$"
-        }
-      ],
-      "serviceAmount": "$2.50",
-      "totalUSD": "$134.00",
-      "totalKHR": "549,400៛",
       "infoLines": [
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"

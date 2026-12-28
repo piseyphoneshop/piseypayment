@@ -10854,6 +10854,36 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-28-007-1798451840281",
+      "invoiceNumber": "007",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T09:56:24.246Z",
+      "customer": "Chea Leuy",
+      "note": "",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "Huawei MatePad 11.5s | Ram 12GB - 256GB",
+          "qty": 1,
+          "amount": "199.00$"
+        },
+        {
+          "name": "Stylus Pencil",
+          "qty": 1,
+          "amount": "10.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$211.50",
+      "totalKHR": "867,150៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

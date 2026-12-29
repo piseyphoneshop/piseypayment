@@ -11078,6 +11078,38 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-29-004-1798509277395",
+      "invoiceNumber": "004",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T01:54:33.340Z",
+      "customer": "ស្រី នីត",
+      "note": "Matcha final ✓✓✓✓",
+      "source": "Telegram",
+      "paymentStatus": "deposit",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "Huawei MatePad 11.5s | Ram8GB 256GB",
+          "qty": 1,
+          "amount": "187.00$"
+        },
+        {
+          "name": "ស្រ្គីន Matepad",
+          "qty": 1,
+          "amount": "5.00$"
+        }
+      ],
+      "serviceAmount": "$10.00",
+      "totalUSD": "$202.00",
+      "totalKHR": "828,200៛",
+      "infoLines": [
+        "💵 បានបង់មុន (Paid) = 15.00$  (61,500៛)",
+        "🔴 នៅសល់ត្រូវបង់ (Balance) = 187.00$  (766,700៛)",
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ សេវា COD ✅"
+      ]
     }
   ]
 }

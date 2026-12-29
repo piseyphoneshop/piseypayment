@@ -1407,6 +1407,14 @@
             "price": 0,
             "currency": "USD",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/Case%209.7.jpg"
+        },
+        {
+            "id": "N4",
+            "name": "iPhone XR | Zin ស្កេនមុខ + Free ខេស ដុំសាកខ្សែសាក",
+            "category": "iPhone",
+            "price": 112,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPhone%20Xr%20Zin.jpg"
         }
     ]
 }

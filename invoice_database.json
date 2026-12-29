@@ -11174,6 +11174,56 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ សេវា COD ✅"
       ]
+    },
+    {
+      "id": "2026-12-29-007-1798528598538",
+      "invoiceNumber": "007",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T07:16:26.799Z",
+      "customer": "អក្សរចិន",
+      "note": "Have charging",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "print_failed",
+      "items": [
+        {
+          "name": "Stylus Pencil",
+          "qty": 1,
+          "amount": "10.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$12.50",
+      "totalKHR": "51,250៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
+    },
+    {
+      "id": "2026-12-29-007-1798528699243",
+      "invoiceNumber": "007",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T07:18:12.872Z",
+      "customer": "អក្សរចិន",
+      "note": "Have charging",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "Stylus Pencil",
+          "qty": 1,
+          "amount": "10.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$12.50",
+      "totalKHR": "51,250៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

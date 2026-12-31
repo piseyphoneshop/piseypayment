@@ -11666,6 +11666,33 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-31-009-1798708793295",
+      "invoiceNumber": "009",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T09:18:36.515Z",
+      "customer": "Sin solo",
+      "note": "",
+      "source": "Page1",
+      "paymentStatus": "deposit",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad Air3 |256GB| ស៊ីម WiFi + ថែមស្រោមថ្លា ស្រី្គន Charging",
+          "qty": 1,
+          "amount": "189.00$"
+        }
+      ],
+      "serviceAmount": "$10.00",
+      "totalUSD": "$199.00",
+      "totalKHR": "815,900៛",
+      "infoLines": [
+        "💵 បានបង់មុន (Paid) = 15.00$  (61,500៛)",
+        "🔴 នៅសល់ត្រូវបង់ (Balance) = 184.00$  (754,400៛)",
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ សេវា COD ✅"
+      ]
     }
   ]
 }

@@ -11636,6 +11636,36 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ J&T ✅"
       ]
+    },
+    {
+      "id": "2026-12-31-008-1798707669129",
+      "invoiceNumber": "008",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T09:01:04.345Z",
+      "customer": "Heng chetra",
+      "note": "Ipad sor  case cute Dak app doch in chat✓✓✓",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPad 9.7 |32GB| ស៊ីម +WiF - Free  ខេសម៉ូត + Free ប៊ិច Charging",
+          "qty": 1,
+          "amount": "98.00$"
+        },
+        {
+          "name": "ស្រ្គីន",
+          "qty": 1,
+          "amount": "2.50$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$103.00",
+      "totalKHR": "422,300៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

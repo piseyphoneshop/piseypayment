@@ -1415,6 +1415,22 @@
             "price": 112,
             "currency": "USD",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iPhone%20Xr%20Zin.jpg"
+        },
+        {
+            "id": "B98",
+            "name": "Ram8GB 256GB - Huawei MatePad 11.5s | ថែម Charging",
+            "category": "Tablet",
+            "price": 212,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/Huawei%2012g.jpg"
+        },
+        {
+            "id": "V64",
+            "name": "8GB 256GB Huawei 11.5s | Grade A  | Keyboard KH +ស្រោម +ប៊ិច ថែមស្គ្រីន Charging",
+            "category": "Tablet",
+            "price": 253,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/Huawei%2012g.jpg"
         }
     ]
 }

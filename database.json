@@ -1431,6 +1431,14 @@
             "price": 253,
             "currency": "USD",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/Huawei%2012g.jpg"
+        },
+        {
+            "id": "N88",
+            "name": "Ram8GB 256GB Huawei 11.5s Grade A | + Magic Keyboard  +  ប៊ិច ថែមស្គ្រីន",
+            "category": "Tablet",
+            "price": 274,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/Huawei%2012g.jpg"
         }
     ]
 }

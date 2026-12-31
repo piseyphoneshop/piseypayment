@@ -11,7 +11,7 @@
             "id": "p1",
             "category": "iPhone",
             "name": "iPhone 14 Pro Max (Bypass)",
-            "price": 198,
+            "price": 219,
             "currency": "USD",
             "desc": "",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iphone14promax.jpg?utm_source=chatgpt.com"
@@ -124,7 +124,7 @@
             "id": "p15",
             "name": "iPhone 16 (Bypass) | 128G",
             "category": "iPhone",
-            "price": 229,
+            "price": 249,
             "currency": "USD",
             "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/iphone16.jpg"
         },

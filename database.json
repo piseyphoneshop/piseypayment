@@ -434,7 +434,7 @@
         },
         {
             "id": "P68",
-            "name": "Ram 12GB - 256GB | Huawei MatePad 11.5s + ថែម Charging",
+            "name": "Ram 12GB - 256GB |Grade B| Huawei MatePad 11.5s + ថែម Charging",
             "category": "Tablet",
             "price": 199,
             "currency": "USD",
@@ -442,7 +442,7 @@
         },
         {
             "id": "P70",
-            "name": "Ram 12GB - 256GB | Huawei  11.5s Grade B | Keyboard KH+ ស្រោម + ប៊ិច ថែមស្គ្រីន",
+            "name": "Ram 12GB - 256GB |Grade B | Huawei  11.5s | Keyboard KH+ ស្រោម + ប៊ិច ថែមស្គ្រីន",
             "category": "Tablet",
             "price": 236,
             "currency": "USD",
@@ -786,7 +786,7 @@
         },
         {
             "id": "P236",
-            "name": "Paper Mate - Huawei  11.5 | Ram8GB 256GB - Grade B",
+            "name": "Paper Mate - Huawei  11.5 | Ram8GB 256GB",
             "category": "Tablet",
             "price": 199,
             "currency": "USD",
@@ -1438,7 +1438,31 @@
             "category": "Tablet",
             "price": 274,
             "currency": "USD",
-            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/Huawei%2012g.jpg"
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/MatepadRam12GB+MagicKeybord.png"
+        },
+        {
+            "id": "N65",
+            "name": "Ram 12GB - 256GB | Grade A | Huawei MatePad 11.5s + ថែម Charging",
+            "category": "Tablet",
+            "price": 224,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/8g.jpg"
+        },
+        {
+            "id": "M44",
+            "name": "Ram 12GB - 256GB |Grade A| Huawei  11.5s | Keyboard KH+ ស្រោម + ប៊ិច ថែមស្គ្រីន",
+            "category": "Tablet",
+            "price": 261,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/8g.jpg"
+        },
+        {
+            "id": "M55",
+            "name": "Ram 12GB - 256GB | Grade A | Huawei  11.5s| Magic Keybord + ប៊ិច ថែមស្គ្រីន",
+            "category": "Tablet",
+            "price": 290,
+            "currency": "USD",
+            "image": "https://raw.githubusercontent.com/piseyphoneshop/piseypayment/main/images/MatepadRam12GB+MagicKeybord.png"
         }
     ]
 }

@@ -11521,6 +11521,31 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2026-12-31-004-1798698828503",
+      "invoiceNumber": "004",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T06:33:29.019Z",
+      "customer": "Solarin konmak",
+      "note": "",
+      "source": "Page1",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPhone 16 (Bypass) | 128G",
+          "qty": 1,
+          "amount": "249.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$251.50",
+      "totalKHR": "1,031,150៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

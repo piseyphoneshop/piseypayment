@@ -12044,31 +12044,6 @@
       ]
     },
     {
-      "id": "2027-01-01-009-1798796185681",
-      "invoiceNumber": "009",
-      "date": "2027-01-01",
-      "datetime": "2027-01-01T09:36:12.328Z",
-      "customer": "Moeun daro",
-      "note": "Som rers oy o ng sart tic mk b ah កម្រិតB",
-      "source": "Telegram",
-      "paymentStatus": "unpaid",
-      "printStatus": "print_failed",
-      "items": [
-        {
-          "name": "Huawei 11.5s Grade B  | Ram8GB 256GB | + Magic Keyboard  +  ប៊ិច ថែមស្គ្រីន",
-          "qty": 1,
-          "amount": "249.00$"
-        }
-      ],
-      "serviceAmount": "$2.50",
-      "totalUSD": "$251.50",
-      "totalKHR": "1,031,150៛",
-      "infoLines": [
-        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
-        "ផ្ញើរតាមរយះ VET ✅"
-      ]
-    },
-    {
       "id": "2027-01-01-009-1798796234036",
       "invoiceNumber": "009",
       "date": "2027-01-01",

@@ -12499,6 +12499,31 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2027-01-02-013-1798881825328",
+      "invoiceNumber": "013",
+      "date": "2027-01-02",
+      "datetime": "2027-01-02T09:22:02.338Z",
+      "customer": "Seth visal",
+      "note": "",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "ខេស Cute iPhone X , Xs",
+          "qty": 1,
+          "amount": "3.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$5.50",
+      "totalKHR": "22,550៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

@@ -12524,6 +12524,33 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2027-01-02-014-1798884631565",
+      "invoiceNumber": "014",
+      "date": "2027-01-02",
+      "datetime": "2027-01-02T10:10:27.325Z",
+      "customer": "Elazer elden",
+      "note": "Blue",
+      "source": "Page1",
+      "paymentStatus": "deposit",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "iPhone XR | Zin ស្កេនមុខ + Free ខេស ដុំសាកខ្សែសាក",
+          "qty": 1,
+          "amount": "112.00$"
+        }
+      ],
+      "serviceAmount": "$10.00",
+      "totalUSD": "$122.00",
+      "totalKHR": "500,200៛",
+      "infoLines": [
+        "💵 បានបង់មុន (Paid) = 15.00$  (61,500៛)",
+        "🔴 នៅសល់ត្រូវបង់ (Balance) = 107.00$  (438,700៛)",
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ សេវា COD ✅"
+      ]
     }
   ]
 }

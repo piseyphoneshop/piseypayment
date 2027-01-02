@@ -12474,6 +12474,31 @@
         "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
         "ផ្ញើរតាមរយះ VET ✅"
       ]
+    },
+    {
+      "id": "2027-01-02-012-1798877169403",
+      "invoiceNumber": "012",
+      "date": "2027-01-02",
+      "datetime": "2027-01-02T08:06:04.344Z",
+      "customer": "Mathay",
+      "note": "",
+      "source": "Telegram",
+      "paymentStatus": "unpaid",
+      "printStatus": "success",
+      "items": [
+        {
+          "name": "Huawei 11.5s Grade B  | Ram8GB 256GB | + Magic Keyboard  +  ប៊ិច ថែមស្គ្រីន",
+          "qty": 1,
+          "amount": "249.00$"
+        }
+      ],
+      "serviceAmount": "$2.50",
+      "totalUSD": "$251.50",
+      "totalKHR": "1,031,150៛",
+      "infoLines": [
+        "អាត្រាលុយខ្មែរ 1$ = 4,100 រៀល",
+        "ផ្ញើរតាមរយះ VET ✅"
+      ]
     }
   ]
 }

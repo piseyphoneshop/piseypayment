@@ -1,0 +1,23 @@
+{
+  "products": [
+    {
+      "template": "Classic Khmer",
+      "model": "iPhone XR",
+      "battery": "81",
+      "spec": "64GB Yellow",
+      "code": "LL/A",
+      "body": "Yes",
+      "display": "Zin",
+      "grade": "A",
+      "face": "Zin",
+      "camera": "Yes",
+      "barcode": "XR64Y81",
+      "price": "150",
+      "shop": "Pisey Phone Shop",
+      "warranty": "1 month",
+      "date": "02/01/2027",
+      "phone": "",
+      "id": "1798903334789"
+    }
+  ]
+}
